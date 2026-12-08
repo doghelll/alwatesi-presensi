@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+:root {
+    --app-font-family: 'Plus Jakarta Sans', sans-serif;
+    --app-primary: #57228a;
+    --app-primary-hover: #49106c;
+    --app-primary-light: #f3e8ff;
+    --app-accent: #38bdf8;
+    --app-bg: #f8fafc;
+    --color-hadir: #10b981;
+    --color-sakit: #3b82f6;
+    --color-izin: #f59e0b;
+    --color-dispen: #8b5cf6;
+    --color-alpha: #ef4444;
+}
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+}
